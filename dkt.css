@@ -1,0 +1,371 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+}
+
+.header {
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-top {
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%; 
+    color: #fff;
+}
+
+.header-top .logo img {
+    height: 40px; 
+    vertical-align: middle;
+}
+
+
+.search-box {
+    display: flex;
+    background-color: #fff;
+    border-radius: 50px; 
+    overflow: hidden;
+    width: 400px; 
+    max-width: 100%;
+}
+
+.search-box input {
+    border: none;
+    padding: 8px 15px;
+    flex-grow: 1;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box button {
+    background-color: #fff;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #333;
+    font-size: 16px;
+}
+
+.auth-cart {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.auth-cart .auth-link {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.2s;
+}
+
+.auth-cart .auth-link:hover {
+    color: #ffd700;
+}
+
+.auth-cart span {
+    color: #aaa;
+}
+
+.auth-cart .cart-icon {
+    position: relative;
+    color: #fff;
+    font-size: 24px;
+    margin-left: 20px;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.auth-cart .cart-count {
+    background-color: #e53935; /* Màu đỏ cho số lượng */
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    line-height: 1;
+}
+
+
+.nav-menu {
+    background-color: #ffd700; 
+    padding: 10px 5%;
+    display: flex;
+    flex-direction: column; 
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    justify-content: flex-start;
+}
+
+.nav-menu .main-menu {
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1); 
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+}
+
+.nav-menu .main-menu li {
+    margin-right: 25px;
+    position: relative; 
+}
+
+.nav-menu .main-menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px 0;
+    display: block;
+    white-space: nowrap; 
+    transition: color 0.2s;
+}
+
+.nav-menu .main-menu .fa-bars {
+    margin-right: 5px;
+}
+
+.nav-menu .main-menu .fa-caret-down {
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+.nav-menu .main-menu a:hover {
+    color: #e53935; 
+}
+
+.nav-menu .sub-links li {
+    margin-right: 20px;
+}
+
+.nav-menu .sub-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    padding: 3px 0;
+    display: block;
+    transition: color 0.2s;
+}
+
+.nav-menu .sub-links a:hover {
+    color: #e53935;
+}
+
+.product-list-grid {
+    display: grid;
+    /* Hiển thị 4 cột trên màn hình lớn, tự động điều chỉnh */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px; 
+    padding: 20px 0;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    display: flex; 
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; 
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.product-info {
+    padding: 15px;
+    text-align: center;
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    height: 40px; 
+    overflow: hidden;
+    line-height: 1.2;
+}
+
+.product-price {
+    font-size: 18px;
+    color: #e53935; 
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.buy-btn, .detail-btn {
+    width: 100%;
+    padding: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.buy-btn {
+    background-color: #ffd700; 
+    color: #000;
+    border: 1px solid #ffd700;
+}
+
+.buy-btn:hover {
+    background-color: #000;
+    color: #ffd700;
+}
+
+.detail-btn {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+    margin-bottom: 0;
+}
+
+.detail-btn:hover {
+    background-color: #f1f1f1;
+}
+
+.map-wrapper {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    height: 400px; 
+}
+
+.map-half {
+    flex: 1; 
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-half img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.card {
+    border: none;
+}
+
+.email-icon {
+    color: #007bff;
+    transition: color 0.2s;
+}
+
+.email-icon:hover {
+    color: #0056b3;
+}
+
+@media (max-width: 992px) {
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .header-top .logo {
+        margin-bottom: 10px;
+        width: 100%;
+    }
+
+    .search-box {
+        order: 3; 
+        width: 90%;
+        margin-top: 10px;
+    }
+
+    .auth-cart {
+        order: 2;
+        margin-top: 5px;
+    }
+
+    .nav-menu .main-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        border: none;
+        padding-bottom: 0;
+    }
+
+    .nav-menu .main-menu li {
+        margin: 5px 10px;
+    }
+
+    .nav-menu .sub-links {
+        justify-content: center;
+    }
+
+    .map-wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .map-half {
+        height: 300px;
+    }
+    
+    /* Responsive cho Product Grid trên Tablet */
+    .product-list-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .header-top {
+        padding: 10px 3%;
+    }
+    
+    .auth-cart {
+        width: 100%;
+        justify-content: center;
+    }
+    .auth-cart .cart-icon {
+        margin-left: 10px;
+    }
+    
+    .nav-menu .main-menu li {
+        margin: 5px 8px;
+    }
+
+    .nav-menu .main-menu a,
+    .nav-menu .sub-links a {
+        font-size: 13px;
+    }
+    
+    .product-list-grid {
+        grid-template-columns: 1fr;
+    }
+    .product-card img {
+        height: 200px; 
+    }
+}
